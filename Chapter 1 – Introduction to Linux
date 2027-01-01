@@ -1,0 +1,83 @@
+
+                                           Chapter 1 – Introduction to Linux 🐧
+
+ 1. Introduction
+
+Linux is an open-source operating system kernel.
+It is widely used in computers, servers, cloud platforms, networking devices and cybersecurity. Linux knowledge is important for system administration, networking and penetration testing.
+
+ 2. What is Linux?
+
+Linux is technically a kernel.
+The kernel is the core part of an operating system that manages hardware and system resources.
+It acts as a bridge between software and hardware.
+
+ Main responsibilities of the kernel
+- Managing memory
+- Managing CPU processes
+- Controlling hardware devices
+- Managing system resources
+
+ 3. What is GNU/Linux?
+
+GNU/Linux combines:
+- Linux kernel – manages system resources.
+- GNU tools – provide utilities and commands used by the operating system.
+  Together, they provide a complete operating system.
+
+ 4. History of Linux
+
+- UNIX was developed at AT&T Bell Labs in the 1970s.
+- The GNU Project was started by Richard Stallman in 1983.
+- Linux was created by Linus Torvalds in 1991.
+- GNU tools and the Linux kernel helped form complete Linux operating systems.
+
+ 5. Open Source
+
+Open-source software makes its source code available so people can study, modify and redistribute it under the applicable licence.
+
+ Advantages
+- Transparency
+- Community collaboration
+- Customisation
+- Learning opportunities
+
+ 6. Linux Distributions
+
+A Linux distribution (distro) combines the Linux kernel with system tools and applications.
+
+Examples:
+- Kali Linux – cybersecurity and penetration testing.
+- Ubuntu – desktop and server use.
+- Debian – stable general-purpose operating system.
+- Fedora – modern Linux technologies.
+
+ 7. Linux Interfaces
+
+ CLI – Command Line Interface a text-based interface where users type commands.
+
+Example: pwd
+
+ GUI – Graphical User Interface an interface that uses windows, icons, menus and buttons.
+
+Example: Ubuntu desktop.
+
+ 8. Important Terminology
+
+
+ Kernel - Core of the operating system 
+ UNIX - Operating system developed in the 1970s 
+ GNU - Free software project 
+ Open Source - Source code available under an open licence 
+ Distribution - Linux kernel bundled with tools and applications 
+ CLI - Command Line Interface 
+ GUI - Graphical User Interface 
+
+
+Course: NDG Linux Essentials v2.0
+Module: 01 – Introduction to Linux
+Status: Completed
+
+
+
+**My suggestion:** Keep your notes in your own words. That will help you remember Linux concepts much better than copying the Cisco lessons.
